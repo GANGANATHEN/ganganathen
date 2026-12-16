@@ -9,6 +9,8 @@
   <a href="mailto:YOUR_EMAIL_ID">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
+  <br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=ganganathen5150&color=8B5CF6&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>
 
 ---
